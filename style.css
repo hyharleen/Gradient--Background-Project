@@ -1,0 +1,76 @@
+ body{
+width: 100%;
+height: 100vh;
+margin: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+background-image: linear-gradient(
+to right top,
+ #051937,
+ #004d7a,
+ #008793,
+ #00bf72,
+ #a8eb12
+);
+}
+section {
+  text-align: center;
+}
+section div {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+#mybutton,
+#mybutton2 {
+  padding: 12px 20px;
+  border: 1px solid rgba(255 , 255 , 255 , 0.3);
+  border-radius: 30px; /* makes it rounded */
+  background-color: #094263;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+  background: rgba(0, 85, 116, 0.3);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+#mybutton:hover{
+    background-color: rgb(85, 92, 225);
+    transform: scale(1.08);
+}
+#mybutton2:hover {
+  background-color: #036f79;
+   transform: scale(1.08);
+}
+  
+.copycode {
+  margin-top: 20px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 13px;
+  display: inline-block;
+  cursor: pointer;
+  background: #1fe9ed;
+  color: #000000;
+  max-width: 260px;        /* makes it smaller */
+  word-break: break-all;   /* allows line break */
+  text-align: left;        /* looks like real code */
+  line-height: 1.4;
+transition: transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.copycode:hover {
+transform: scale(1.05);
+}
+h1 {
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: white;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
